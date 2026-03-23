@@ -1,0 +1,21 @@
+{
+  "name": "Sistema de Rifas E&J PREMIUM",
+  "short_name": "WM Rifas",
+  "description": "Gestión profesional de rifas y boletería",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "Logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "Logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
